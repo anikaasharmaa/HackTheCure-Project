@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Family Health Room</title>
+<meta name="claude:search" content="A family health app demo with English text and a Hindi voice. An elder shows a medicine or asks a question and gets a spoken, animated explanation, then answers five simple daily questions. Family sees a daily summary with worrying symptoms flagged. Large type, marigold and pink. Text and voice can each be set to Hindi, English or Spanish. Also: medicine explainer, caregiver dashboard, elder care app.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><a class="brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 38V18C4 10 12 10 20 2C28 10 36 10 36 18V38z" fill="#d6246e"/><path d="M20 33C8 25 11 16 16 16C18 16 20 18 20 20C20 18 22 16 24 16C29 16 32 25 20 33z" fill="#fff"/></svg><span id="brand">Family Health Room</span></a>
+<nav id="nav"></nav><div class="langs"><label><span id="voiceL">Voice</span><select id="voice"></select></label><label><span id="langL">Text</span><select id="lang"></select></label></div></header>
+<main id="app"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="qrcode.js"></script><script src="data.js"></script><script src="scenes.js"></script><script src="app.js"></script>
+</body></html>
