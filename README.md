@@ -1,6 +1,6 @@
 # Family Health Room
 
-A website with English text and a Hindi voice, where an elder shows a medicine and gets a spoken, animated explanation, answers five daily questions, and family far away sees the day's summary. Text and voice can each be switched to Hindi, English or Spanish.
+A website with English text and a Hindi voice, where visitors first choose patient or family and their languages. Patients get spoken, animated medicine explanations, a daily AI check-in, five quick questions, a health history and a home remedy checker. Family far away gets a page of the day's updates. Text and voice can each be switched to Hindi, English or Spanish.
 
 ## Run it
 No build step. Serve this folder and open it, for example `python3 -m http.server`, then http://localhost:8000. It also runs on GitHub Pages.
@@ -20,6 +20,8 @@ The AI gets the medicine facts and a list of 15 scenes. It returns which scenes 
 - Symptoms such as dizziness or chest pain are checked in the page itself, before any AI, and put on the family page at once.
 - Questions about stopping, skipping or changing a dose always go to "ask your doctor" and are saved for the next visit.
 - Combination products are never treated as the single medicine with the same brand name.
+- Home remedies are checked against a short sourced list first, and the list overrides the AI. The AI may only say "fine" when it found a trusted source; otherwise the answer is "unknown".
+- Health history an elder adds is visible to everyone in the room and is sent to the AI for context.
 - Medicine facts are paraphrased from MedlinePlus. Have a clinician and a native speaker check them before real use.
 
 ## What needs what
